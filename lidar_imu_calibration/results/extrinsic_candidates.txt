@@ -1,0 +1,30 @@
+# LiDAR-IMU Extrinsic Candidates
+# Generated from gravity alignment (g_lidar→g_imu, error<0.005°)
+# Roll/pitch are correct. Only yaw is ambiguous offline.
+#
+# To switch: replace extrinsic_R in utlidar_fastlio.yaml with desired candidate.
+# Recommended test order: 180° first (matches original YAML), then 0°.
+#
+# --- yaw=180° (CURRENT, matches original YAML) ---
+# Euler: roll=+10.75° pitch=-8.13° yaw=+179.23°
+# extrinsic_R: [ -0.989899,  0.013235,  0.141411,
+#                 0.013235, -0.982722,  0.184615,
+#                 0.141411,  0.184615,  0.972584 ]
+
+# --- yaw=0° ---
+# Euler: roll=+10.30° pitch=+23.28° yaw=-0.83°
+# extrinsic_R: [  0.918500,  0.084900,  0.386200,
+#                -0.013300,  0.982800, -0.184400,
+#                -0.395200,  0.164300,  0.903800 ]
+
+# --- yaw=90° ---
+# Euler: roll=+26.38° pitch=+7.50° yaw=+91.33°
+# extrinsic_R: [ -0.022900, -0.897000,  0.441400,
+#                 0.991200,  0.037200,  0.127200,
+#                -0.130600,  0.440400,  0.888200 ]
+
+# --- yaw=270° ---
+# Euler: roll=-5.30° pitch=+7.08° yaw=-92.80°
+# extrinsic_R: [ -0.048400,  0.995100,  0.086200,
+#                -0.991200, -0.037200, -0.127000,
+#                -0.123200, -0.091600,  0.988100 ]
